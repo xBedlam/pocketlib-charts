@@ -13,11 +13,11 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 99
+          "count": 117
         },
         {
           "label": "Не советую",
-          "count": 12
+          "count": 14
         },
         {
           "label": "Не оторваться",
@@ -25,8 +25,8 @@
         }
       ],
       "reactions": {
-        "recommend": 99,
-        "do_not_recommend": 12
+        "recommend": 117,
+        "do_not_recommend": 14
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -56,7 +56,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 301
+          "count": 325
         },
         {
           "label": "Не советую",
@@ -64,11 +64,11 @@
         },
         {
           "label": "Не оторваться",
-          "count": 15
+          "count": 16
         }
       ],
       "reactions": {
-        "recommend": 301,
+        "recommend": 325,
         "do_not_recommend": 31
       },
       "description_source": "Яндекс Книги",
@@ -90,13 +90,13 @@
           },
           {
             "label": "4,08 LiveLib",
-            "vote_count": 290,
+            "vote_count": 293,
             "stars": 408,
             "source_url": "/book/1018137832-dom-styda-lin-jovart"
           },
           {
             "label": "4,1 Goodreads",
-            "vote_count": 522,
+            "vote_count": 523,
             "stars": 410,
             "source_url": "/book/show/231067208-the-hollow-girl",
             "source_work_id": 244304466,
@@ -152,21 +152,21 @@
             "reviews_attempt_at": 1797243332,
             "key": "work:2428647",
             "path": "",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           },
           "LiveLib": {
             "reviews_attempt_at": 1797243332,
             "key": "book:1018137832",
             "path": "/book/1018137832-dom-styda-lin-jovart",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           },
           "Goodreads": {
             "reviews_attempt_at": 1797243332,
             "key": "work:244304466",
             "path": "/book/show/231067208-the-hollow-girl",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           }
         }
@@ -182,20 +182,20 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 1024
+          "count": 1038
         },
         {
           "label": "Не оторваться",
-          "count": 117
+          "count": 119
         },
         {
           "label": "Не советую",
-          "count": 93
+          "count": 94
         }
       ],
       "reactions": {
-        "recommend": 1024,
-        "do_not_recommend": 93
+        "recommend": 1038,
+        "do_not_recommend": 94
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -215,7 +215,7 @@
           },
           {
             "label": "4,07 LiveLib",
-            "vote_count": 1290,
+            "vote_count": 1293,
             "stars": 407,
             "source_url": "/book/1016091559-popovich-sergej-shargunov"
           },
@@ -295,21 +295,21 @@
             "reviews_attempt_at": 1797243332,
             "key": "work:2344237",
             "path": "",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           },
           "LiveLib": {
             "reviews_attempt_at": 1797243332,
             "key": "book:1016091559",
             "path": "/book/1016091559-popovich-sergej-shargunov",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           },
           "Goodreads": {
             "reviews_attempt_at": 1797243332,
             "key": "work:291626068",
             "path": "/book/show/251888711",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           }
         }
@@ -328,7 +328,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 69
+          "count": 84
         },
         {
           "label": "Не советую",
@@ -340,7 +340,7 @@
         }
       ],
       "reactions": {
-        "recommend": 69,
+        "recommend": 84,
         "do_not_recommend": 6
       },
       "description_source": "Яндекс Книги",
@@ -361,14 +361,14 @@
             "source_url": ""
           },
           {
-            "label": "3,82 LiveLib",
-            "vote_count": 61,
-            "stars": 382,
+            "label": "3,83 LiveLib",
+            "vote_count": 66,
+            "stars": 383,
             "source_url": "/book/1018529440-vecherinka-lzhetsov-kelsi-koks"
           },
           {
             "label": "3,91 Goodreads",
-            "vote_count": 32556,
+            "vote_count": 32577,
             "stars": 391,
             "source_url": "/book/show/217388119-party-of-liars",
             "source_work_id": 223888297,
@@ -385,20 +385,20 @@
             "reviews_attempt_at": 1797243332,
             "key": "work:2495728",
             "path": "",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           },
           "LiveLib": {
             "reviews_attempt_at": 1797243332,
             "key": "book:1018529440",
             "path": "/book/1018529440-vecherinka-lzhetsov-kelsi-koks",
-            "rating_at": 1797689079
+            "rating_at": 1797774541
           },
           "Goodreads": {
             "reviews_attempt_at": 1797243332,
             "key": "work:223888297",
             "path": "/book/show/217388119-party-of-liars",
-            "rating_at": 1797689079
+            "rating_at": 1797774541
           }
         }
       }
@@ -413,11 +413,11 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 119
+          "count": 135
         },
         {
           "label": "Не советую",
-          "count": 11
+          "count": 12
         },
         {
           "label": "Фуууу",
@@ -425,8 +425,8 @@
         }
       ],
       "reactions": {
-        "recommend": 119,
-        "do_not_recommend": 11
+        "recommend": 135,
+        "do_not_recommend": 12
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -444,9 +444,9 @@
             "source_url": ""
           },
           {
-            "label": "4,11 LiveLib",
-            "vote_count": 18,
-            "stars": 411,
+            "label": "4,09 LiveLib",
+            "vote_count": 23,
+            "stars": 409,
             "source_url": "/work/1018597804-mag-selskogo-profilya-aleksej-shirokov"
           },
           {
@@ -470,21 +470,21 @@
             "reviews_attempt_at": 1797243332,
             "key": "work:2380221",
             "path": "",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           },
           "LiveLib": {
             "reviews_attempt_at": 1797243332,
             "key": "work:1018597804",
             "path": "/work/1018597804-mag-selskogo-profilya-aleksej-shirokov",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           },
           "Goodreads": {
             "reviews_attempt_at": 1797243332,
             "key": "work:283532144",
             "path": "/book/show/249014481",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           }
         }
@@ -500,28 +500,28 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 51
+          "count": 53
         },
         {
           "label": "Не советую",
-          "count": 29
+          "count": 32
         },
         {
-          "label": "Фуууу",
+          "label": "Скучно",
           "count": 2
         }
       ],
       "reactions": {
-        "recommend": 51,
-        "do_not_recommend": 29
+        "recommend": 53,
+        "do_not_recommend": 32
       },
       "description_source": "Яндекс Книги",
       "feedback": {
         "ratings": [
           {
-            "label": "3,93 LiveLib",
-            "vote_count": 61,
-            "stars": 393,
+            "label": "3,89 LiveLib",
+            "vote_count": 64,
+            "stars": 389,
             "source_url": "/work/1007315338-zima-aleksandry-ekaterina-zadohina"
           },
           {
@@ -557,14 +557,14 @@
             "reviews_attempt_at": 1797243332,
             "key": "work:1007315338",
             "path": "/work/1007315338-zima-aleksandry-ekaterina-zadohina",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           },
           "Goodreads": {
             "reviews_attempt_at": 1797243332,
             "key": "work:316154781",
             "path": "/book/show/267662496",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           }
         }
@@ -580,7 +580,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 231
+          "count": 245
         },
         {
           "label": "Романтично",
@@ -592,7 +592,7 @@
         }
       ],
       "reactions": {
-        "recommend": 231
+        "recommend": 245
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -611,9 +611,9 @@
             "source_url": ""
           },
           {
-            "label": "4,25 LiveLib",
-            "vote_count": 125,
-            "stars": 425,
+            "label": "4,22 LiveLib",
+            "vote_count": 144,
+            "stars": 422,
             "source_url": "/book/1018432660-favority-lda-dana-delon"
           }
         ],
@@ -646,14 +646,14 @@
             "reviews_attempt_at": 1797243332,
             "key": "work:2505080",
             "path": "",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           },
           "LiveLib": {
             "reviews_attempt_at": 1797243332,
             "key": "book:1018432660",
             "path": "/book/1018432660-favority-lda-dana-delon",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           },
           "Goodreads": {
@@ -669,10 +669,13 @@
       "cover_url": "https://api.bookmate.ru/assets/books-covers/3c/59/QRPdMwSg-ipad.jpeg?image_hash=8444f143d48bb8b7afc40a8b835d1f2b",
       "author": "Ника Веймар, Эмили Ли, Лина Смит",
       "description": "Сборник новогодних рассказов современных авторов: Ники Веймар, Эмили Ли, Лины Смит, Влады Виксен, Виолетты Гузино, Дарьи Жук, Аксаны Кобинец, Дианы Лебедь, Юлии Макаревич, Эль Рудой, Ирис Харди, Марии Волконской. 12 сказок — как 12 ударов курантов в новогоднюю ночь: светлые истории о любви и надежде и жутковатые зимние притчи, от которых тревожно замирает сердце. Новогодье двулико — одна его сторона сверкает гирляндами, пахнет мандаринами, сулит исполнение заветных желаний. Но его мрачная ипостась завывает метелью за окном, бросает комья снега в лицо путника, будит тех, кому положено спать до весны. 12 рассказов сборника, как 12 ударов курантов, разделяют новогоднюю ночь на до и после, прошлое и будущее, оставляя между ними мгновение, когда мир замирает в ожидании чуда. Тогда можно бросить вызов Йольскому коту, увидеть, как тихо подкрадывается Карачун, или доверить наивной глиняной птичке самое заветное желание. Смелее вступайте в Новогодье: накройте стол, позовите друзей, распахните дверь в ожидании волшебства. Но помните: не всякое чудо — доброе, и никто не знает, какой лик Новогодья повстречается вам на пороге.",
+      "russian_isbns": [
+        "9785002812738"
+      ],
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 45
+          "count": 48
         },
         {
           "label": "Не советую",
@@ -684,7 +687,7 @@
         }
       ],
       "reactions": {
-        "recommend": 45,
+        "recommend": 48,
         "do_not_recommend": 5
       },
       "description_source": "Яндекс Книги",
@@ -718,7 +721,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 33
+          "count": 35
         },
         {
           "label": "Не советую",
@@ -730,7 +733,7 @@
         }
       ],
       "reactions": {
-        "recommend": 33,
+        "recommend": 35,
         "do_not_recommend": 7
       },
       "description_source": "Яндекс Книги",
@@ -745,14 +748,14 @@
         "first_publication_year": "2026",
         "ratings": [
           {
-            "label": "3,79 LiveLib",
-            "vote_count": 35,
-            "stars": 379,
+            "label": "3,75 LiveLib",
+            "vote_count": 38,
+            "stars": 375,
             "source_url": "/work/1018370656-dzjohatsu-dzho-spejn"
           },
           {
             "label": "3,91 Goodreads",
-            "vote_count": 1335,
+            "vote_count": 1337,
             "stars": 391,
             "source_url": "/book/show/254939189-never-to-be-found",
             "source_work_id": 252972144,
@@ -790,21 +793,21 @@
             "reviews_attempt_at": 1797243332,
             "key": "work:2483436",
             "path": "",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           },
           "LiveLib": {
             "reviews_attempt_at": 1797243332,
             "key": "work:1018370656",
             "path": "/work/1018370656-dzjohatsu-dzho-spejn",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           },
           "Goodreads": {
             "reviews_attempt_at": 1797243332,
             "key": "work:252972144",
             "path": "/book/show/254939189-never-to-be-found",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           }
         }
@@ -820,11 +823,11 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 3018
+          "count": 3025
         },
         {
           "label": "Весело",
-          "count": 742
+          "count": 743
         },
         {
           "label": "Познавательно",
@@ -832,7 +835,7 @@
         }
       ],
       "reactions": {
-        "recommend": 3018
+        "recommend": 3025
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -885,7 +888,7 @@
             "reviews_attempt_at": 1797243332,
             "key": "work:43343",
             "path": "",
-            "rating_at": 1797689079,
+            "rating_at": 1797774541,
             "reviews_at": 1797243332
           },
           "LiveLib": {

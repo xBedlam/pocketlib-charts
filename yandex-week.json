@@ -13,7 +13,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 2320
+          "count": 2339
         },
         {
           "label": "Не оторваться",
@@ -21,11 +21,11 @@
         },
         {
           "label": "Познавательно",
-          "count": 359
+          "count": 360
         }
       ],
       "reactions": {
-        "recommend": 2320
+        "recommend": 2339
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -77,7 +77,7 @@
             "reviews_attempt_at": 1797954619,
             "key": "work:130566",
             "path": "",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797954619
           },
           "LiveLib": {
@@ -102,7 +102,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 138
+          "count": 149
         },
         {
           "label": "Не советую",
@@ -114,7 +114,7 @@
         }
       ],
       "reactions": {
-        "recommend": 138,
+        "recommend": 149,
         "do_not_recommend": 7
       },
       "description_source": "Яндекс Книги",
@@ -130,13 +130,13 @@
         "ratings": [
           {
             "label": "4,1 LiveLib",
-            "vote_count": 799,
+            "vote_count": 809,
             "stars": 410,
             "source_url": "/work/1001945300-nedelya-zimy-mejv-binchi"
           },
           {
             "label": "3,89 Goodreads",
-            "vote_count": 63478,
+            "vote_count": 63506,
             "stars": 389,
             "source_url": "/book/show/15990489-a-week-in-winter",
             "source_work_id": 21746515,
@@ -192,21 +192,21 @@
             "reviews_attempt_at": 1797954619,
             "key": "work:2092313",
             "path": "",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797954619
           },
           "LiveLib": {
             "reviews_attempt_at": 1797954619,
             "key": "work:1001945300",
             "path": "/work/1001945300-nedelya-zimy-mejv-binchi",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797954619
           },
           "Goodreads": {
             "reviews_attempt_at": 1797954619,
             "key": "work:21746515",
             "path": "/book/show/15990489-a-week-in-winter",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797954619
           }
         }
@@ -222,28 +222,28 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 994
+          "count": 1046
         },
         {
           "label": "Не советую",
-          "count": 52
+          "count": 56
         },
         {
           "label": "Мило",
-          "count": 27
+          "count": 29
         }
       ],
       "reactions": {
-        "recommend": 994,
-        "do_not_recommend": 52
+        "recommend": 1046,
+        "do_not_recommend": 56
       },
       "description_source": "Яндекс Книги",
       "feedback": {
         "ratings": [
           {
-            "label": "4,17 LiveLib",
-            "vote_count": 96,
-            "stars": 417,
+            "label": "4,16 LiveLib",
+            "vote_count": 102,
+            "stars": 416,
             "source_url": "/book/1012729666-ryabinovaya-skazka-dlya-nepokornoj-tsarevny-elena-mihaljova"
           }
         ],
@@ -279,14 +279,14 @@
             "reviews_attempt_at": 1797954619,
             "key": "book:1012729666",
             "path": "/book/1012729666-ryabinovaya-skazka-dlya-nepokornoj-tsarevny-elena-mihaljova",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797954619
           },
           "Goodreads": {
             "reviews_attempt_at": 1797954619,
             "key": "work:268401010",
             "path": "/book/show/243630710",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797954619
           }
         }
@@ -305,19 +305,20 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 349
+          "count": 372
         },
         {
           "label": "Мило",
-          "count": 13
+          "count": 14
         },
         {
-          "label": "До слез",
-          "count": 9
+          "label": "Не советую",
+          "count": 11
         }
       ],
       "reactions": {
-        "recommend": 349
+        "recommend": 372,
+        "do_not_recommend": 11
       },
       "description_source": "Яндекс Книги"
     },
@@ -331,7 +332,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 78
+          "count": 84
         },
         {
           "label": "Не советую",
@@ -343,7 +344,7 @@
         }
       ],
       "reactions": {
-        "recommend": 78,
+        "recommend": 84,
         "do_not_recommend": 4
       },
       "description_source": "Яндекс Книги",
@@ -364,14 +365,14 @@
             "source_url": ""
           },
           {
-            "label": "4,02 LiveLib",
-            "vote_count": 107,
-            "stars": 402,
+            "label": "4,03 LiveLib",
+            "vote_count": 110,
+            "stars": 403,
             "source_url": "/work/1018373698-9-skrytyh-zhiznej-robert-gold"
           },
           {
             "label": "3,99 Goodreads",
-            "vote_count": 1563,
+            "vote_count": 1566,
             "stars": 399,
             "source_url": "/book/show/211491332-nine-hidden-lives",
             "source_work_id": 217742040,
@@ -427,21 +428,21 @@
             "reviews_attempt_at": 1797954619,
             "key": "work:2481270",
             "path": "",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797954619
           },
           "LiveLib": {
             "reviews_attempt_at": 1797954619,
             "key": "work:1018373698",
             "path": "/work/1018373698-9-skrytyh-zhiznej-robert-gold",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797954619
           },
           "Goodreads": {
             "reviews_attempt_at": 1797954619,
             "key": "work:217742040",
             "path": "/book/show/211491332-nine-hidden-lives",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797954619
           }
         }
@@ -457,11 +458,11 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 25
+          "count": 27
         },
         {
           "label": "Не советую",
-          "count": 4
+          "count": 5
         },
         {
           "label": "Романтично",
@@ -469,16 +470,16 @@
         }
       ],
       "reactions": {
-        "recommend": 25,
-        "do_not_recommend": 4
+        "recommend": 27,
+        "do_not_recommend": 5
       },
       "description_source": "Яндекс Книги",
       "feedback": {
         "ratings": [
           {
-            "label": "3,77 LiveLib",
-            "vote_count": 13,
-            "stars": 377,
+            "label": "3,79 LiveLib",
+            "vote_count": 14,
+            "stars": 379,
             "source_url": "/book/1018701361-rozhdestvenskoe-delo-eshli-tinkl"
           }
         ],
@@ -494,7 +495,7 @@
             "reviews_attempt_at": 1797954619,
             "key": "book:1018701361",
             "path": "/book/1018701361-rozhdestvenskoe-delo-eshli-tinkl",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797954619
           },
           "Goodreads": {
@@ -513,11 +514,11 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 218
+          "count": 227
         },
         {
           "label": "Не советую",
-          "count": 18
+          "count": 19
         },
         {
           "label": "Весело",
@@ -525,8 +526,8 @@
         }
       ],
       "reactions": {
-        "recommend": 218,
-        "do_not_recommend": 18
+        "recommend": 227,
+        "do_not_recommend": 19
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -544,9 +545,9 @@
             "source_url": ""
           },
           {
-            "label": "4,02 LiveLib",
-            "vote_count": 33,
-            "stars": 402,
+            "label": "4,04 LiveLib",
+            "vote_count": 34,
+            "stars": 404,
             "source_url": "/work/1018597804-mag-selskogo-profilya-aleksej-shirokov"
           },
           {
@@ -570,21 +571,21 @@
             "reviews_attempt_at": 1797875535,
             "key": "work:2380221",
             "path": "",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797875535
           },
           "LiveLib": {
             "reviews_attempt_at": 1797875535,
             "key": "work:1018597804",
             "path": "/work/1018597804-mag-selskogo-profilya-aleksej-shirokov",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797875535
           },
           "Goodreads": {
             "reviews_attempt_at": 1797875535,
             "key": "work:283532144",
             "path": "/book/show/249014481",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797875535
           }
         }
@@ -600,7 +601,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 586
+          "count": 587
         },
         {
           "label": "Познавательно",
@@ -612,14 +613,14 @@
         }
       ],
       "reactions": {
-        "recommend": 586
+        "recommend": 587
       },
       "description_source": "Яндекс Книги",
       "feedback": {
         "ratings": [
           {
             "label": "4,35 LiveLib",
-            "vote_count": 344,
+            "vote_count": 348,
             "stars": 435,
             "source_url": "/book/1017102052-malenkie-sekrety-bolshogo-schastya-32-razgovora-v-pridorozhnom-kafe-tatyana-muzhitskaya"
           }
@@ -637,7 +638,7 @@
             "reviews_attempt_at": 1797954619,
             "key": "book:1017102052",
             "path": "/book/1017102052-malenkie-sekrety-bolshogo-schastya-32-razgovora-v-pridorozhnom-kafe-tatyana-muzhitskaya",
-            "rating_at": 1798281510
+            "rating_at": 1798380015
           }
         }
       }
@@ -652,7 +653,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 42
+          "count": 49
         },
         {
           "label": "Не советую",
@@ -664,7 +665,7 @@
         }
       ],
       "reactions": {
-        "recommend": 42,
+        "recommend": 49,
         "do_not_recommend": 5
       },
       "description_source": "Яндекс Книги",
@@ -672,7 +673,7 @@
         "ratings": [
           {
             "label": "4,27 LiveLib",
-            "vote_count": 370,
+            "vote_count": 376,
             "stars": 427,
             "source_url": "/book/1018171633-osen-v-rossijskoj-imperii-igor-evdokimov"
           }
@@ -708,7 +709,7 @@
             "reviews_attempt_at": 1797954619,
             "key": "book:1018171633",
             "path": "/book/1018171633-osen-v-rossijskoj-imperii-igor-evdokimov",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797954619
           },
           "Goodreads": {
@@ -730,7 +731,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 764
+          "count": 765
         },
         {
           "label": "Познавательно",
@@ -742,7 +743,7 @@
         }
       ],
       "reactions": {
-        "recommend": 764
+        "recommend": 765
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -786,14 +787,14 @@
             "reviews_attempt_at": 1797954619,
             "key": "work:1002748670",
             "path": "/work/1002748670-kak-razgovarivat-s-mudakami-chto-delat-s-neadekvatnymi-i-nevynosimymi-lyudmi-v-vashej-zhizni-mark-goulston",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797954619
           },
           "Goodreads": {
             "reviews_attempt_at": 1797954619,
             "key": "work:259761733",
             "path": "/book/show/241179667",
-            "rating_at": 1798296735,
+            "rating_at": 1798380015,
             "reviews_at": 1797954619
           }
         }

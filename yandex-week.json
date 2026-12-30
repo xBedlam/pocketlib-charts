@@ -13,11 +13,11 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 22
+          "count": 23
         },
         {
           "label": "Не советую",
-          "count": 6
+          "count": 8
         },
         {
           "label": "Скучно",
@@ -25,8 +25,8 @@
         }
       ],
       "reactions": {
-        "recommend": 22,
-        "do_not_recommend": 6
+        "recommend": 23,
+        "do_not_recommend": 8
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -59,7 +59,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 432
+          "count": 450
         },
         {
           "label": "Мило",
@@ -67,12 +67,12 @@
         },
         {
           "label": "Не советую",
-          "count": 13
+          "count": 14
         }
       ],
       "reactions": {
-        "recommend": 432,
-        "do_not_recommend": 13
+        "recommend": 450,
+        "do_not_recommend": 14
       },
       "description_source": "Яндекс Книги"
     },
@@ -86,20 +86,20 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 171
+          "count": 182
         },
         {
           "label": "Не советую",
-          "count": 25
+          "count": 28
         },
         {
           "label": "Романтично",
-          "count": 13
+          "count": 14
         }
       ],
       "reactions": {
-        "recommend": 171,
-        "do_not_recommend": 25
+        "recommend": 182,
+        "do_not_recommend": 28
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -176,11 +176,11 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 119
+          "count": 128
         },
         {
           "label": "Не советую",
-          "count": 30
+          "count": 31
         },
         {
           "label": "Мило",
@@ -188,8 +188,8 @@
         }
       ],
       "reactions": {
-        "recommend": 119,
-        "do_not_recommend": 30
+        "recommend": 128,
+        "do_not_recommend": 31
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -251,7 +251,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 17
+          "count": 18
         },
         {
           "label": "Мудро",
@@ -263,7 +263,7 @@
         }
       ],
       "reactions": {
-        "recommend": 17
+        "recommend": 18
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -404,7 +404,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 35
+          "count": 37
         },
         {
           "label": "Не советую",
@@ -416,7 +416,7 @@
         }
       ],
       "reactions": {
-        "recommend": 35,
+        "recommend": 37,
         "do_not_recommend": 11
       },
       "description_source": "Яндекс Книги",
@@ -476,7 +476,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 2373
+          "count": 2380
         },
         {
           "label": "Не оторваться",
@@ -488,7 +488,7 @@
         }
       ],
       "reactions": {
-        "recommend": 2373
+        "recommend": 2380
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -562,11 +562,11 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 12
+          "count": 13
         }
       ],
       "reactions": {
-        "recommend": 12
+        "recommend": 13
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -631,7 +631,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 305
+          "count": 306
         },
         {
           "label": "Не советую",
@@ -643,7 +643,7 @@
         }
       ],
       "reactions": {
-        "recommend": 305,
+        "recommend": 306,
         "do_not_recommend": 50
       },
       "description_source": "Яндекс Книги",

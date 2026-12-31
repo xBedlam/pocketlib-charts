@@ -13,11 +13,11 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 23
+          "count": 24
         },
         {
           "label": "Не советую",
-          "count": 8
+          "count": 9
         },
         {
           "label": "Скучно",
@@ -25,8 +25,8 @@
         }
       ],
       "reactions": {
-        "recommend": 23,
-        "do_not_recommend": 8
+        "recommend": 24,
+        "do_not_recommend": 9
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -59,19 +59,19 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 457
+          "count": 471
+        },
+        {
+          "label": "Мило",
+          "count": 15
         },
         {
           "label": "Не советую",
           "count": 15
-        },
-        {
-          "label": "Мило",
-          "count": 14
         }
       ],
       "reactions": {
-        "recommend": 457,
+        "recommend": 471,
         "do_not_recommend": 15
       },
       "description_source": "Яндекс Книги"
@@ -86,11 +86,11 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 188
+          "count": 200
         },
         {
           "label": "Не советую",
-          "count": 28
+          "count": 31
         },
         {
           "label": "Романтично",
@@ -98,8 +98,8 @@
         }
       ],
       "reactions": {
-        "recommend": 188,
-        "do_not_recommend": 28
+        "recommend": 200,
+        "do_not_recommend": 31
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -112,9 +112,9 @@
         "first_publication_year": "2026",
         "ratings": [
           {
-            "label": "4,38 LiveLib",
-            "vote_count": 216,
-            "stars": 438,
+            "label": "4,36 LiveLib",
+            "vote_count": 224,
+            "stars": 436,
             "source_url": "/book/1018432876-obeschannaya-duhu-zimy-marta-sokol"
           }
         ],
@@ -147,14 +147,14 @@
             "reviews_attempt_at": 1798460972,
             "key": "work:2412715",
             "path": "",
-            "rating_at": 1798647971,
+            "rating_at": 1798731966,
             "reviews_at": 1798460972
           },
           "LiveLib": {
             "reviews_attempt_at": 1798460972,
             "key": "book:1018432876",
             "path": "/book/1018432876-obeschannaya-duhu-zimy-marta-sokol",
-            "rating_at": 1798647971,
+            "rating_at": 1798731966,
             "reviews_at": 1798460972
           },
           "Goodreads": {
@@ -176,7 +176,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 131
+          "count": 139
         },
         {
           "label": "Не советую",
@@ -188,16 +188,16 @@
         }
       ],
       "reactions": {
-        "recommend": 131,
+        "recommend": 139,
         "do_not_recommend": 32
       },
       "description_source": "Яндекс Книги",
       "feedback": {
         "ratings": [
           {
-            "label": "3,57 LiveLib",
-            "vote_count": 99,
-            "stars": 357,
+            "label": "3,6 LiveLib",
+            "vote_count": 110,
+            "stars": 360,
             "source_url": "/book/1018279753-luchshe-chem-nastoyaschaya-zhizn-bruk-krouford"
           }
         ],
@@ -232,7 +232,7 @@
             "reviews_attempt_at": 1798460972,
             "key": "book:1018279753",
             "path": "/book/1018279753-luchshe-chem-nastoyaschaya-zhizn-bruk-krouford",
-            "rating_at": 1798647971,
+            "rating_at": 1798731966,
             "reviews_at": 1798460972
           },
           "Goodreads": {
@@ -251,7 +251,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 19
+          "count": 21
         },
         {
           "label": "Мудро",
@@ -263,7 +263,7 @@
         }
       ],
       "reactions": {
-        "recommend": 19
+        "recommend": 21
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -374,21 +374,21 @@
             "reviews_attempt_at": 1798460972,
             "key": "work:190191",
             "path": "",
-            "rating_at": 1798647971,
+            "rating_at": 1798731966,
             "reviews_at": 1798460972
           },
           "LiveLib": {
             "reviews_attempt_at": 1798460972,
             "key": "work:1018477741",
             "path": "/work/1018477741-dusha-lilit-mariya-korelli",
-            "rating_at": 1798647971,
+            "rating_at": 1798731966,
             "reviews_at": 1798460972
           },
           "Goodreads": {
             "reviews_attempt_at": 1798460972,
             "key": "work:1098448",
             "path": "/book/show/1111477.The_Soul_of_Lilith",
-            "rating_at": 1798647971,
+            "rating_at": 1798731966,
             "reviews_at": 1798460972
           }
         }
@@ -404,19 +404,19 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 38
+          "count": 40
         },
         {
           "label": "Не советую",
           "count": 11
         },
         {
-          "label": "Не оторваться",
-          "count": 2
+          "label": "До слез",
+          "count": 3
         }
       ],
       "reactions": {
-        "recommend": 38,
+        "recommend": 40,
         "do_not_recommend": 11
       },
       "description_source": "Яндекс Книги",
@@ -436,9 +436,9 @@
             "source_url": ""
           },
           {
-            "label": "4,02 LiveLib",
-            "vote_count": 24,
-            "stars": 402,
+            "label": "4,04 LiveLib",
+            "vote_count": 26,
+            "stars": 404,
             "source_url": "/book/1018300090-beregina-evgeniya-nekrasova"
           }
         ],
@@ -451,14 +451,14 @@
             "reviews_attempt_at": 1798460972,
             "key": "work:2440605",
             "path": "",
-            "rating_at": 1798647971,
+            "rating_at": 1798731966,
             "reviews_at": 1798460972
           },
           "LiveLib": {
             "reviews_attempt_at": 1798460972,
             "key": "book:1018300090",
             "path": "/book/1018300090-beregina-evgeniya-nekrasova",
-            "rating_at": 1798647971
+            "rating_at": 1798731966
           },
           "Goodreads": {
             "reviews_attempt_at": 1798460972
@@ -476,7 +476,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 2385
+          "count": 2391
         },
         {
           "label": "Не оторваться",
@@ -488,7 +488,7 @@
         }
       ],
       "reactions": {
-        "recommend": 2385
+        "recommend": 2391
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -540,7 +540,7 @@
             "reviews_attempt_at": 1798561777,
             "key": "work:130566",
             "path": "",
-            "rating_at": 1798647971,
+            "rating_at": 1798731966,
             "reviews_at": 1798561777
           },
           "LiveLib": {
@@ -563,10 +563,19 @@
         {
           "label": "Советую",
           "count": 13
+        },
+        {
+          "label": "Не советую",
+          "count": 1
+        },
+        {
+          "label": "Скучно",
+          "count": 1
         }
       ],
       "reactions": {
-        "recommend": 13
+        "recommend": 13,
+        "do_not_recommend": 1
       },
       "description_source": "Яндекс Книги",
       "feedback": {
@@ -601,21 +610,21 @@
             "reviews_attempt_at": 1798460972,
             "key": "work:2232740",
             "path": "",
-            "rating_at": 1798647971,
+            "rating_at": 1798731966,
             "reviews_at": 1798460972
           },
           "LiveLib": {
             "reviews_attempt_at": 1798460972,
             "key": "book:1016152675",
             "path": "/book/1016152675-pelmen-bessmertnyj-anatolij-drozdov",
-            "rating_at": 1798647971,
+            "rating_at": 1798731966,
             "reviews_at": 1798460972
           },
           "Goodreads": {
             "reviews_attempt_at": 1798460972,
             "key": "work:305909299",
             "path": "/book/show/259661035",
-            "rating_at": 1798647971,
+            "rating_at": 1798731966,
             "reviews_at": 1798460972
           }
         }
@@ -631,7 +640,7 @@
       "reaction_counts": [
         {
           "label": "Советую",
-          "count": 307
+          "count": 309
         },
         {
           "label": "Не советую",
@@ -643,7 +652,7 @@
         }
       ],
       "reactions": {
-        "recommend": 307,
+        "recommend": 309,
         "do_not_recommend": 50
       },
       "description_source": "Яндекс Книги",
@@ -694,7 +703,7 @@
             "reviews_attempt_at": 1798460972,
             "key": "work:130313",
             "path": "",
-            "rating_at": 1798647971,
+            "rating_at": 1798731966,
             "reviews_at": 1798460972
           },
           "LiveLib": {

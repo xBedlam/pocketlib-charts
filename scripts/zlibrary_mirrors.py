@@ -14,12 +14,13 @@ import requests
 from bs4 import BeautifulSoup
 
 SEEDS = ('z-library.qa', 'z-lib.sk', 'libb.la')
+GUEST_RELAY = 'proxy.zlibraryproxies.workers.dev'
 FEED = Path('zlibrary-mirrors.json')
 HOST = re.compile(r'[a-z0-9](?:[a-z0-9-]{0,60}[a-z0-9])?\.[a-z]{2,24}')
 
 
 def get(host, path):
-    if not HOST.fullmatch(host):
+    if host != GUEST_RELAY and not HOST.fullmatch(host):
         return b''
     try:
         addresses = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
@@ -79,6 +80,9 @@ def collect():
         targets = list(dict.fromkeys([*SEEDS, *last, *sorted(h for h in votes if votes[h] >= 2)]))[:16]
         good = [h for h, ok in zip(targets, pool.map(works, targets)) if ok]
     print('Confirmed guest search:', good)
+    # Monitor separately. The relay must never vote or enter the regular pool.
+    relay_ok = works(GUEST_RELAY)
+    print('Guest relay search:', relay_ok)
     pending = [h for h in targets if votes[h] >= 2 and h not in SEEDS and h not in good and h not in last]
     if not good and not pending and FEED.exists():
         raise SystemExit('No confirmed search or quorum. Keeping the last signed list.')
@@ -87,7 +91,8 @@ def collect():
     for h, t in last.items():
         checked.setdefault(h, t)
     Path('payload.json').write_text(json.dumps(dict(kind='pocketlib-zlibrary-1', issued=now,
-        checked=checked, pending=pending, seeds=SEEDS), separators=(',', ':')), encoding='ascii')
+        checked=checked, pending=pending, seeds=SEEDS,
+        guest_relay={'host': GUEST_RELAY, 'cards': relay_ok}), separators=(',', ':')), encoding='ascii')
 
 
 if __name__ == '__main__':

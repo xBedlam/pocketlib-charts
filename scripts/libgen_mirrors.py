@@ -3,13 +3,37 @@ import base64
 import collections
 import concurrent.futures
 import json
+import ipaddress
+import socket
 import re
 import time
 from pathlib import Path
 from urllib.parse import urlsplit
 
 from bs4 import BeautifulSoup
-from zlibrary_mirrors import get
+import requests
+
+
+def get(host, path):
+    if not HOST.fullmatch(host):
+        return b''
+    try:
+        if any(not ipaddress.ip_address(a[4][0]).is_global for a in socket.getaddrinfo(host,443,type=socket.SOCK_STREAM)):
+            return b''
+        with requests.get('https://' + host + path, timeout=(6, 12), stream=True,
+                          allow_redirects=False, headers={'User-Agent': 'PocketLibrary/0.5 (OPDS reader)'}) as r:
+            print(host, path.split('?')[0], r.status_code, r.headers.get('Content-Type', '')[:60])
+            if r.status_code != 200:
+                return b''
+            body = bytearray()
+            for part in r.iter_content(16384):
+                body.extend(part)
+                if len(body) > 2_000_000:
+                    return b''
+            return bytes(body)
+    except (OSError, requests.RequestException) as error:
+        print(host, type(error).__name__)
+        return b''
 
 HOST = re.compile(r'libgen\.[a-z]{2,12}')
 SEEDS = ['libgen.li', 'libgen.la', 'libgen.bz', 'libgen.gl', 'libgen.vg']

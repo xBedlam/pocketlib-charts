@@ -14,6 +14,15 @@ import proxy_watchdog as watchdog
 
 
 class ProxyFeedTests(unittest.TestCase):
+    def test_proxy_monster_socks5(self):
+        row = {"protocol": "SOCKS5", "ip": "8.8.4.4", "port": 1080}
+        raw = json.dumps({"proxies": [row, row, None, dict(row, port="65536"),
+                           dict(row, protocol="http"), dict(row, ip="127.0.0.1")]}).encode()
+        lines = collector.source_lines(raw, "proxymonster")
+        self.assertEqual(collector.candidates(lines, "proxymonster"), (["socks5://8.8.4.4:1080"], 1))
+        self.assertEqual(collector.source_lines(b'{}', "proxymonster"), [])
+
+
     def test_watchdog_checks_each_publication_age(self):
         now = datetime.now(timezone.utc)
         for seconds, expected in ((0, "fresh"), (5399, "fresh"), (5400, "retry"),
@@ -163,6 +172,7 @@ class ProxyFeedTests(unittest.TestCase):
             results = [
                 collector.SourceResult(10, ["weak"]),
                 collector.SourceResult(100, new, checked_at=accepted),
+                collector.SourceResult(0, []),
                 collector.SourceResult(0, []),
             ]
             with (

@@ -32,6 +32,7 @@ SOURCES = {
         "https://raw.githubusercontent.com/litportnet/free-proxy-list/live/proxies/https.txt",
         "https://litport.net/api/free-proxy?list=https&limit=32&format=txt-proto",
     ),
+    "proxymonster": ("https://raw.githubusercontent.com/proxy-monster/free-proxy-list/main/all.json",),
     "freeharbor": ("https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/verified.txt",),
 }
 
@@ -123,6 +124,29 @@ def retry_after(headers):
     return 0
 
 
+def source_lines(body, name):
+    if name != "proxymonster":
+        return [line for line in body.decode("utf-8-sig").splitlines() if line.strip()]
+    data = json.loads(body.decode("utf-8-sig"))
+    rows = data.get("proxies") if isinstance(data, dict) else None
+    if not isinstance(rows, list):
+        return []
+    lines = []
+    for row in rows:
+        if not isinstance(row, dict) or str(row.get("protocol", "")).lower() != "socks5":
+            continue
+        host, port = row.get("ip"), str(row.get("port", ""))
+        if not isinstance(host, str) or not port.isascii() or not port.isdigit():
+            continue
+        try:
+            ip = ipaddress.IPv4Address(host)
+        except ValueError:
+            continue
+        if ip.is_global and not ip.is_multicast:
+            lines.append(f"socks5://{ip}:{port}")
+    return lines
+
+
 def fetch(name, minimum):
     deadline = monotonic() + 65
     best = SourceResult(0, [])
@@ -132,7 +156,7 @@ def fetch(name, minimum):
             delay = uniform(0.25, 0.75)
             try:
                 body = read_body(address, 2 * 1024 * 1024, deadline, 12)
-                lines = [line for line in body.decode("utf-8-sig").splitlines() if line.strip()]
+                lines = source_lines(body, name)
                 entries, duplicates = candidates(lines, name)
                 result = SourceResult(len(lines), entries, duplicates, datetime.now(timezone.utc))
             except HTTPError as error:
@@ -145,7 +169,7 @@ def fetch(name, minimum):
                 reason = "timeout" if isinstance(cause, TimeoutError) else "network error"
                 retry = True
             except ValueError as error:
-                reason = "bad UTF-8" if isinstance(error, UnicodeDecodeError) else "response too large"
+                reason = "invalid JSON" if isinstance(error, json.JSONDecodeError) else ("bad UTF-8" if isinstance(error, UnicodeDecodeError) else "response too large")
                 retry = False
             else:
                 if len(result.candidates) >= minimum:

@@ -1,0 +1,46 @@
+name: PocketLib Mirrors
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: pocketlib-mirrors
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+      - name: Check catalogue responses
+        run: |
+          /usr/bin/python3 -m venv --system-site-packages .env
+          .env/bin/python -m pip install requests beautifulsoup4
+          .env/bin/python scripts/mirrors.py collect
+      - name: Sign updated lists
+        env:
+          SIGNING_KEY: ${{ secrets.POCKETLIB_MIRROR_KEY }}
+        run: python3 -I -S scripts/mirrors.py publish
+      - name: Publish all lists in one commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh auth setup-git
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add mirrors.json zlibrary-mirrors.json libgen-mirrors.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh signed PocketLib mirror lists'
+          for attempt in 1 2 3; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase origin main
+          done
+          exit 1
+

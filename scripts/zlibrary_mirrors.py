@@ -79,14 +79,15 @@ def collect():
         targets = list(dict.fromkeys([*SEEDS, *last, *sorted(h for h in votes if votes[h] >= 2)]))[:16]
         good = [h for h, ok in zip(targets, pool.map(works, targets)) if ok]
     print('Confirmed guest search:', good)
-    if not good and FEED.exists():
-        raise SystemExit('No confirmed search. Keeping the last signed list.')
+    pending = [h for h in targets if votes[h] >= 2 and h not in SEEDS and h not in good and h not in last]
+    if not good and not pending and FEED.exists():
+        raise SystemExit('No confirmed search or quorum. Keeping the last signed list.')
     # Seeds are already shipped in PocketLib. Never mark them checked without cards.
     checked = {h: now for h in good}
     for h, t in last.items():
         checked.setdefault(h, t)
     Path('payload.json').write_text(json.dumps(dict(kind='pocketlib-zlibrary-1', issued=now,
-        checked=checked, seeds=SEEDS), separators=(',', ':')), encoding='ascii')
+        checked=checked, pending=pending, seeds=SEEDS), separators=(',', ':')), encoding='ascii')
 
 
 if __name__ == '__main__':
